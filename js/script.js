@@ -2,7 +2,7 @@
 
 
 const userName = 'Ivan'; // User's name
-const userAge = 20; // Гser's age
+const userAge = 20; // User's age
 const verification = true; // Is the user verified?
 const registrationDate = '2025-05-25'; // User's registration date 
 const userCardNumber = 12312312312123123123123123n; // User card number
@@ -24,10 +24,3 @@ console.log('userCardNumber:', typeof userCardNumber);
 console.log('promoCode:', typeof promoCode);
 console.log('nickName:', typeof nickName);
 console.log('availableBonus:', typeof availableBonus);
-
-
-
-
-
-
-

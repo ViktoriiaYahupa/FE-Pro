@@ -52,6 +52,7 @@ if (countDevisors === 2){
     console.log(`${someInteger} не є простим число`);
 }
 
+//***************************************************************************************
 // 5. Given a certain number.
 // Determine whether this number can be obtained by raising the number 3 to a certain power.
 // (For example, the numbers 9, 81 can be obtained, but 13 cannot.)
